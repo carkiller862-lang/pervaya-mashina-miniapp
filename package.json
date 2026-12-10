@@ -1,0 +1,7 @@
+{
+  "name": "pervaya-mashina-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=18"},
+  "scripts": {"test": "node tests/run.js", "bot": "node bot/bot.js"}
+}
