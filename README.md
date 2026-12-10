@@ -37,3 +37,5 @@ tests/run.js       автотесты (node tests/run.js)
 - Локально: `npm test`. Тесты используют заглушки DOM и Telegram, в настоящем WebView они не запускались.
 - Реальную проверку на iOS и Android проведите так: откройте бота, нажмите кнопку меню, пройдите подбор, проверьте кнопку «Назад», тему Telegram и отправку результата.
 - Для отладки: Telegram Desktop → Settings → Advanced → Experimental → Enable webview inspecting.
+
+а
